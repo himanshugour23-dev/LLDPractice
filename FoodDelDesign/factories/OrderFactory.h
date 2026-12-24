@@ -9,6 +9,8 @@
 #include <string>
 using namespace std;
 
+//Dumb factory class to create Order objects based on the order type
+
 class OrderFactory {
 public:
     virtual Order* createOrder(User* user, Cart* cart, Restaurant* restaurant, const vector<MenuItem>& menuItems,
